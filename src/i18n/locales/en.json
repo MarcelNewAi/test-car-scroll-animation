@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "title": "",
+    "description": ""
+  },
+  "nav": {
+    "home": "Home"
+  },
+  "home": {
+    "title": "Template ready",
+    "intro": "Routing, localisation, and design tokens are configured."
+  },
+  "languages": {
+    "en": "English",
+    "sl": "Slovenian"
+  },
+  "common": {
+    "languageLabel": "Language"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "backHome": "Back to home"
+  }
+}

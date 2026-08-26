@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "title": "",
+    "description": ""
+  },
+  "nav": {
+    "home": "Domov"
+  },
+  "home": {
+    "title": "Predloga je pripravljena",
+    "intro": "Usmerjanje, lokalizacija in oblikovni žetoni so nastavljeni."
+  },
+  "languages": {
+    "en": "Angleščina",
+    "sl": "Slovenščina"
+  },
+  "common": {
+    "languageLabel": "Jezik"
+  },
+  "notFound": {
+    "title": "Strani ni bilo mogoče najti",
+    "backHome": "Nazaj na domačo stran"
+  }
+}

@@ -1,0 +1,25 @@
+# dependencies
+/node_modules/
+
+# production
+/dist/
+/public/sitemap.xml
+
+# local tooling
+/.netlify/
+*.tsbuildinfo
+
+# environment files
+.env*
+!.env.example
+
+# operating systems and editors
+.DS_Store
+Thumbs.db
+*.swp
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
